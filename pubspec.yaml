@@ -1,0 +1,41 @@
+name: snake_game
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flame: ^1.35.1
+
+  bloc: ^9.2.0
+  flutter_bloc: ^9.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+  flutter_lints: ^5.0.0
+
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/apple.png
+    - assets/images/head1.png
+    - assets/images/body.png
+    - assets/images/tail.png
+    - assets/images/rightup.png
+    - assets/images/rightdown.png
+    - assets/images/leftup.png
+    - assets/images/leftdown.png
+    - assets/images/grass_side.png
+    - assets/images/grass_top.png
